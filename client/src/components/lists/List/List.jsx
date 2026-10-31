@@ -216,17 +216,18 @@ const List = React.memo(({ id, index }) => {
                 <EditName listId={id} onClose={handleEditNameClose} />
               ) : (
                 <div className={styles.headerName}>
-                  {list.color && (
-                    <Icon
-                      name="circle"
-                      className={classNames(
-                        styles.headerNameColor,
-                        globalStyles[`color${upperFirst(camelCase(list.color))}`],
-                      )}
-                    />
-                  )}
-                  {list.name}
-                </div>
+                {list.color && (
+                  <Icon
+                    name="circle"
+                    className={classNames(
+                      styles.headerNameColor,
+                      globalStyles[`color${upperFirst(camelCase(list.color))}`],
+                    )}
+                  />
+                )}
+                {list.name}
+                {cardIds?.length >= 2 && ` [${cardIds?.length}]`}
+              </div>
               )}
               {list.type !== ListTypes.ACTIVE && (
                 <Icon
@@ -286,7 +287,7 @@ const List = React.memo(({ id, index }) => {
             <div ref={cardsWrapperRef} className={styles.cardsInnerWrapper}>
               <div className={styles.cardsOuterWrapper}>{cardsNode}</div>
             </div>
-                        {!addCardPosition && canAddCard && (
+            {!addCardPosition && canAddCard && cardIds?.length > 0 && (
               <div className={styles.addCardButtonWrapper}>
                 <button
                   type="button"

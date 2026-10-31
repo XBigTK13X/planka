@@ -371,9 +371,9 @@ export default {
     action: {
       activateUser: 'Activate user',
       activateUser_title: 'Activate User',
-      addAnotherCard: 'Add another card',
-      addAnotherList: 'Add another list',
-      addAnotherTask: 'Add another task',
+      addAnotherCard: 'Add card',
+      addAnotherList: 'Add list',
+      addAnotherTask: 'Add task',
       addCard: 'Add card',
       addCard_title: 'Add Card',
       addComment: 'Add comment',

@@ -6,6 +6,4 @@ set -e
 docker build -t $PLANKA_DOCKER_IMAGE .
 set +e
 
-if [ ! -z $1 ]; then
-  docker push $PLANKA_DOCKER_IMAGE
-fi
+docker push $PLANKA_DOCKER_IMAGE
