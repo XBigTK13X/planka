@@ -9,8 +9,9 @@
  * https://sailsjs.com/config/http
  */
 
-const serveStatic = require('serve-static');
-const sails = require('sails');
+const path = require('path')
+const serveStatic = require('serve-static')
+const sails = require('sails')
 
 module.exports.http = {
   /**
@@ -55,12 +56,24 @@ module.exports.http = {
     poweredBy: false,
 
     www(req, res, next) {
-      const middleware = serveStatic(sails.config.paths.public, {
-        maxAge: sails.config.http.cache,
-        immutable: req.url.startsWith('/assets/'),
-      });
+      const requestPath = req.path || req.url.split('?')[0]
+      const isPwaMetadata = requestPath === '/manifest.json' || requestPath === '/sw.js'
 
-      return middleware(req, res, next);
+      const middleware = serveStatic(sails.config.paths.public, {
+        maxAge: isPwaMetadata ? 0 : sails.config.http.cache,
+        immutable: req.url.startsWith('/assets/'),
+        setHeaders(response, filePath) {
+          const filename = path.basename(filePath)
+          if (filename === 'manifest.json') {
+            response.setHeader('Content-Type', 'application/manifest+json; charset=utf-8')
+            response.setHeader('Cache-Control', 'no-cache')
+          } else if (filename === 'sw.js') {
+            response.setHeader('Cache-Control', 'no-cache')
+          }
+        },
+      })
+
+      return middleware(req, res, next)
     },
   },
 };
