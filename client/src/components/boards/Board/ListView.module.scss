@@ -67,7 +67,7 @@
   }
 
   .segment {
-    background: rgba(223, 227, 230, 0.8);
+    background: var(--color-bg-list-translucent);
     border-radius: 3px;
     margin-bottom: 12px;
     padding: 6px;
@@ -80,7 +80,7 @@
     width: 100%;
 
     @supports (-moz-appearance: none) {
-      scrollbar-color: rgba(0, 0, 0, 0.32) rgba(0, 0, 0, 0.08);
+      scrollbar-color: var(--color-scrollbar-thumb) var(--color-scrollbar-track);
     }
   }
 }

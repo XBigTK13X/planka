@@ -6,10 +6,12 @@
 import React, { useCallback } from 'react';
 import classNames from 'classnames';
 import { shallowEqual, useDispatch, useSelector } from 'react-redux';
+import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router';
 import { Button, Icon, Menu } from 'semantic-ui-react';
 import { usePopup } from '../../../lib/popup';
 
+import { useTheme } from '../../../hooks';
 import selectors from '../../../selectors';
 import entryActions from '../../../entry-actions';
 import Paths from '../../../constants/Paths';
@@ -72,6 +74,9 @@ const Header = React.memo(() => {
   }, shallowEqual);
 
   const dispatch = useDispatch();
+  const [t] = useTranslation();
+  const { isDark, toggleTheme } = useTheme();
+  const themeToggleLabel = t(isDark ? 'common.switchToLightMode' : 'common.switchToDarkMode');
 
   const handleToggleFavoritesClick = useCallback(() => {
     dispatch(entryActions.toggleFavorites(!isFavoritesEnabled));
@@ -158,6 +163,16 @@ const Header = React.memo(() => {
               <UserAvatar id={user.id} size="small" />
             </Menu.Item>
           </UserActionsPopup>
+          <Menu.Item
+            as="button"
+            type="button"
+            aria-label={themeToggleLabel}
+            title={themeToggleLabel}
+            className={classNames(styles.item, styles.itemHoverable, styles.themeToggle)}
+            onClick={toggleTheme}
+          >
+            <Icon fitted name={isDark ? 'sun' : 'moon'} />
+          </Menu.Item>
         </Menu.Menu>
       </Menu>
     </div>

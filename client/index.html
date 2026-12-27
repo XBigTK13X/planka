@@ -11,6 +11,14 @@
     <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    <script>
+      try {
+        var stored = localStorage.getItem('planka-theme');
+        document.documentElement.dataset.theme = stored === 'dark' ? 'dark' : 'light';
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
   </head>
   <body id="app">
     <noscript>You need to enable JavaScript to run this app.</noscript>

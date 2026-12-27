@@ -1,0 +1,8 @@
+Read and execute airef/round-1/prompt/01-theme-foundation-and-tokens.md [High] (add theme context, persistence, and CSS tokens)
+Read and execute airef/round-1/prompt/02-header-dark-mode-toggle.md [Low] (add top-right dark mode toggle button)
+Read and execute airef/round-1/prompt/03-semantic-ui-dark-overrides.md [High] (add Semantic UI dark overrides and popup tokens)
+Read and execute airef/round-1/prompt/04-global-and-third-party-widget-styles.md [Low] (theme global styles and third-party widgets)
+Read and execute airef/round-1/prompt/05-tokenize-board-list-card-styles.md [High] (tokenize board, list, and card stylesheets)
+Read and execute airef/round-1/prompt/06-tokenize-common-project-user-styles.md [High] (tokenize common, project, user, and activity styles)
+Read and execute airef/round-1/prompt/07-tokenize-secondary-feature-styles.md [Low] (tokenize secondary feature component stylesheets)
+-> Read and execute airef/round-1/prompt/08-audit-build-and-visual-verification.md [High] (audit tokens, contrast, tests, and builds)

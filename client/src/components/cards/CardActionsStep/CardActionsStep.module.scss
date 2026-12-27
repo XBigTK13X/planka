@@ -10,7 +10,7 @@
   }
 
   .actionBarItem {
-    color: rgba(0, 0, 0, 0.87);
+    color: var(--color-text-primary);
     cursor: pointer;
     display: flex;
     flex: 1;
@@ -21,12 +21,12 @@
     user-select: none;
 
     &:not(:last-child) {
-      border-right: 1px solid #eee;
+      border-right: 1px solid var(--color-divider);
     }
 
     &:hover {
-      background: rgba(0, 0, 0, 0.05);
-      color: rgba(0, 0, 0, 0.95);
+      background: var(--color-bg-overlay-subtle);
+      color: var(--color-text-heading);
     }
   }
 
@@ -40,7 +40,7 @@
   }
 
   .divider {
-    background: #eee;
+    background: var(--color-divider);
     border: 0;
     height: 1px;
   }

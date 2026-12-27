@@ -5,7 +5,7 @@
 
 :global(#app) {
   .dropzone {
-    background: white;
+    background: var(--color-bg-surface);
     font-size: 20px;
     font-weight: bold;
     inset: 0;

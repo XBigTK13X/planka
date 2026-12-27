@@ -35,7 +35,7 @@
     overflow-y: auto;
 
     @supports (-moz-appearance: none) {
-      scrollbar-color: rgba(0, 0, 0, 0.32) transparent;
+      scrollbar-color: var(--color-scrollbar-thumb) transparent;
       scrollbar-width: thin;
     }
 
@@ -59,7 +59,7 @@
   }
 
   .text {
-    color: #444444;
+    color: var(--color-text-secondary);
     font-size: 12px;
     font-weight: bold;
     padding-bottom: 6px;

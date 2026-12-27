@@ -1,0 +1,1031 @@
+[data-theme='dark'] {
+  body {
+    background-color: var(--color-bg-app);
+    color: var(--color-text-primary);
+  }
+
+  a {
+    color: var(--color-text-link);
+
+    &:hover {
+      color: var(--color-text-link-hover);
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-text-heading);
+  }
+
+  .ui.header {
+    color: var(--color-text-heading);
+
+    .sub.header {
+      color: var(--color-text-muted);
+    }
+
+    &.dividing {
+      border-bottom-color: var(--color-divider);
+    }
+
+    &.block {
+      background: var(--color-bg-surface-subtle);
+      border-color: var(--color-border);
+    }
+
+    &.attached {
+      border-color: var(--color-border);
+    }
+
+    &.disabled {
+      color: var(--color-text-disabled);
+    }
+  }
+
+  .ui.divider {
+    color: var(--color-text-secondary);
+
+    &:not(.vertical):not(.horizontal) {
+      border-top-color: var(--color-divider);
+      border-bottom-color: rgba(255, 255, 255, 0.04);
+    }
+
+    &.horizontal {
+      color: var(--color-text-muted);
+
+      &:before,
+      &:after {
+        border-top-color: var(--color-divider);
+        border-bottom-color: rgba(255, 255, 255, 0.04);
+      }
+    }
+
+    &.vertical {
+      color: var(--color-text-muted);
+
+      &:before,
+      &:after {
+        border-left-color: var(--color-divider);
+        border-right-color: rgba(255, 255, 255, 0.04);
+      }
+    }
+  }
+
+  .ui.dimmer {
+    background-color: rgba(12, 14, 18, 0.78);
+  }
+
+  .ui.modal {
+    background: var(--color-bg-modal);
+    color: var(--color-text-primary);
+    box-shadow: var(--color-shadow-modal);
+    border: 1px solid var(--color-border);
+
+    > .header {
+      background: var(--color-bg-modal);
+      color: var(--color-text-heading);
+      border-bottom: 1px solid var(--color-divider);
+    }
+
+    > .content {
+      background: var(--color-bg-modal);
+      color: var(--color-text-primary);
+    }
+
+    > .scrolling.content {
+      background: var(--color-bg-modal);
+    }
+
+    > .actions {
+      background: var(--color-bg-surface-subtle);
+      border-top: 1px solid var(--color-divider);
+    }
+
+    > .close.icon {
+      color: var(--color-text-muted);
+
+      &:hover {
+        color: var(--color-text-primary);
+      }
+    }
+  }
+
+  .ui.popup:not(.inverted) {
+    background: var(--color-bg-popup);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+    box-shadow: var(--color-shadow-popup);
+
+    > .header {
+      color: var(--color-text-heading);
+    }
+
+    &:before {
+      background: var(--color-bg-popup);
+      box-shadow: 1px 1px 0 0 var(--color-border);
+    }
+
+    &.bottom.popup:before {
+      background: var(--color-bg-popup);
+    }
+
+    &.top.popup:before {
+      background: var(--color-bg-popup);
+    }
+
+    &.left.center.popup:before,
+    &.right.center.popup:before {
+      background: var(--color-bg-popup);
+    }
+
+    &.bottom.center.popup:before,
+    &.bottom.left.popup:before,
+    &.bottom.right.popup:before {
+      box-shadow: -1px -1px 0 0 var(--color-border);
+    }
+
+    &.left.center.popup:before {
+      box-shadow: 1px -1px 0 0 var(--color-border);
+    }
+
+    &.right.center.popup:before {
+      box-shadow: -1px 1px 0 0 var(--color-border);
+    }
+  }
+
+  [data-tooltip]:not([data-inverted]):before {
+    background: var(--color-bg-popup);
+    box-shadow: 1px 1px 0 0 var(--color-border);
+  }
+
+  [data-tooltip]:not([data-inverted]):after {
+    background: var(--color-bg-popup);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+    box-shadow: var(--color-shadow-popup);
+  }
+
+  .ui.button:not(.primary):not(.secondary):not(.positive):not(.negative):not(.red):not(.orange):not(.yellow):not(.olive):not(.green):not(.teal):not(.blue):not(.violet):not(.purple):not(.pink):not(.brown):not(.black):not(.grey):not(.inverted):not(.basic) {
+    background-color: var(--color-bg-button);
+    color: var(--color-text-primary);
+    box-shadow: 0 0 0 1px var(--color-border) inset;
+
+    &:hover {
+      background-color: var(--color-bg-button-hover);
+      color: var(--color-text-heading);
+    }
+
+    &:focus {
+      background-color: var(--color-bg-button-hover);
+      color: var(--color-text-heading);
+    }
+
+    &:active,
+    &.active {
+      background-color: var(--color-bg-button-active);
+      color: var(--color-text-heading);
+    }
+
+    &:disabled,
+    &.disabled {
+      background-color: var(--color-bg-button);
+      color: var(--color-text-disabled);
+      opacity: 0.45 !important;
+    }
+  }
+
+  .ui.basic.button:not(.primary):not(.secondary):not(.positive):not(.negative):not(.red):not(.orange):not(.yellow):not(.olive):not(.green):not(.teal):not(.blue):not(.violet):not(.purple):not(.pink):not(.brown):not(.black):not(.grey):not(.inverted),
+  .ui.basic.buttons .button:not(.primary):not(.secondary):not(.positive):not(.negative):not(.red):not(.orange):not(.yellow):not(.olive):not(.green):not(.teal):not(.blue):not(.violet):not(.purple):not(.pink):not(.brown):not(.black):not(.grey):not(.inverted) {
+    background: transparent;
+    color: var(--color-text-primary);
+    box-shadow: 0 0 0 1px var(--color-border-strong) inset;
+
+    &:hover {
+      background: var(--color-bg-overlay-hover);
+      color: var(--color-text-heading);
+      box-shadow: 0 0 0 1px var(--color-border-strong) inset;
+    }
+
+    &:focus {
+      background: var(--color-bg-overlay-hover);
+      color: var(--color-text-heading);
+      box-shadow: 0 0 0 1px var(--color-border-input-focus) inset;
+    }
+
+    &:active,
+    &.active {
+      background: var(--color-bg-overlay-active);
+      color: var(--color-text-heading);
+      box-shadow: 0 0 0 1px var(--color-border-strong) inset;
+    }
+  }
+
+  .ui.icon.button:not(.primary):not(.secondary):not(.positive):not(.negative):not(.red):not(.orange):not(.yellow):not(.olive):not(.green):not(.teal):not(.blue):not(.violet):not(.purple):not(.pink):not(.brown):not(.black):not(.grey):not(.inverted) {
+    color: var(--color-text-primary);
+  }
+
+  .ui.labeled.button:not(.primary):not(.secondary):not(.positive):not(.negative) > .label {
+    background-color: var(--color-bg-surface);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+  }
+
+  .ui.form {
+    color: var(--color-text-primary);
+
+    .field > label {
+      color: var(--color-text-secondary);
+    }
+
+    .fields > .field > label {
+      color: var(--color-text-secondary);
+    }
+
+    input:not([type]),
+    input[type='date'],
+    input[type='datetime-local'],
+    input[type='email'],
+    input[type='number'],
+    input[type='password'],
+    input[type='search'],
+    input[type='tel'],
+    input[type='time'],
+    input[type='text'],
+    input[type='file'],
+    input[type='url'],
+    textarea,
+    select {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input);
+      color: var(--color-text-primary);
+
+      &::placeholder {
+        color: var(--color-text-subtle);
+      }
+
+      &:focus {
+        background: var(--color-bg-input-focus);
+        border-color: var(--color-border-input-focus);
+        color: var(--color-text-primary);
+      }
+
+      &:disabled {
+        background: var(--color-bg-input-disabled);
+        color: var(--color-text-disabled);
+      }
+    }
+
+    .field.error {
+      label {
+        color: var(--color-danger-text);
+      }
+
+      input:not([type]),
+      input[type='date'],
+      input[type='datetime-local'],
+      input[type='email'],
+      input[type='number'],
+      input[type='password'],
+      input[type='search'],
+      input[type='tel'],
+      input[type='time'],
+      input[type='text'],
+      input[type='file'],
+      input[type='url'],
+      textarea,
+      select,
+      .ui.dropdown {
+        background: var(--color-danger-bg);
+        border-color: var(--color-danger-border);
+        color: var(--color-danger-text);
+      }
+    }
+
+    .ui.selection.dropdown {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input);
+      color: var(--color-text-primary);
+    }
+  }
+
+  .ui.input {
+    color: var(--color-text-primary);
+
+    > input {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input);
+      color: var(--color-text-primary);
+
+      &::placeholder {
+        color: var(--color-text-subtle);
+      }
+
+      &:focus {
+        background: var(--color-bg-input-focus);
+        border-color: var(--color-border-input-focus);
+        color: var(--color-text-primary);
+      }
+
+      &:disabled {
+        background: var(--color-bg-input-disabled);
+        color: var(--color-text-disabled);
+      }
+    }
+
+    &.focus > input {
+      background: var(--color-bg-input-focus);
+      border-color: var(--color-border-input-focus);
+      color: var(--color-text-primary);
+    }
+
+    &.icon > i.icon {
+      color: var(--color-text-muted);
+    }
+
+    &.transparent > input {
+      background-color: transparent;
+      border-color: transparent;
+      color: var(--color-text-primary);
+    }
+
+    &.labeled > .ui.label {
+      background-color: var(--color-bg-surface-elevated);
+      color: var(--color-text-secondary);
+      border-color: var(--color-border-input);
+    }
+
+    &.error > input {
+      background-color: var(--color-danger-bg);
+      border-color: var(--color-danger-border);
+      color: var(--color-danger-text);
+    }
+  }
+
+  #app .ui.input.error > input {
+    background-color: var(--color-danger-bg) !important;
+    border-color: var(--color-danger-border) !important;
+    color: var(--color-danger-text) !important;
+  }
+
+  .ui.dropdown {
+    color: var(--color-text-primary);
+
+    > .dropdown.icon {
+      color: var(--color-text-muted);
+    }
+
+    > .default.text,
+    .default.text {
+      color: var(--color-text-subtle);
+    }
+
+    .menu {
+      background: var(--color-bg-popup);
+      border-color: var(--color-border);
+      box-shadow: var(--color-shadow-popup);
+
+      > .item {
+        color: var(--color-text-primary);
+        border-top-color: var(--color-border-subtle);
+
+        &:hover {
+          background: var(--color-bg-surface-hover);
+          color: var(--color-text-heading);
+        }
+
+        &.selected,
+        &.selected:hover {
+          background: var(--color-bg-surface-hover);
+          color: var(--color-text-heading);
+        }
+
+        &.active {
+          background: var(--color-bg-surface-active);
+          color: var(--color-text-heading);
+        }
+
+        .description {
+          color: var(--color-text-muted);
+        }
+      }
+
+      > .divider {
+        border-top-color: var(--color-divider);
+      }
+
+      > .header {
+        color: var(--color-text-muted);
+      }
+
+      > .message {
+        color: var(--color-text-muted);
+      }
+
+      > .ui.search.input input {
+        background: var(--color-bg-input);
+        border-color: var(--color-border-input);
+        color: var(--color-text-primary);
+      }
+    }
+
+    &.selection {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input);
+      color: var(--color-text-primary);
+
+      &:hover {
+        border-color: var(--color-border-strong);
+      }
+
+      &.active,
+      &.visible,
+      &:focus {
+        border-color: var(--color-border-input-focus);
+
+        .menu {
+          border-color: var(--color-border-input-focus);
+        }
+      }
+
+      > input.search {
+        color: var(--color-text-primary);
+      }
+
+      &.visible > .text:not(.default) {
+        color: var(--color-text-primary);
+      }
+    }
+
+    &.multiple.selection > .label {
+      background-color: var(--color-bg-surface-elevated);
+      color: var(--color-text-primary);
+      box-shadow: 0 0 0 1px var(--color-border) inset;
+    }
+  }
+
+  .ui.checkbox {
+    label,
+    + label {
+      color: var(--color-text-primary);
+
+      &:hover {
+        color: var(--color-text-heading);
+      }
+    }
+
+    .box:before,
+    label:before {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-strong);
+    }
+
+    .box:hover::before,
+    label:hover::before {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input-focus);
+    }
+
+    input:focus ~ .box:before,
+    input:focus ~ label:before {
+      background: var(--color-bg-input);
+      border-color: var(--color-border-input-focus);
+    }
+
+    input:focus ~ .box,
+    input:focus ~ label {
+      color: var(--color-text-heading);
+    }
+
+    input:checked ~ .box:before,
+    input:checked ~ label:before {
+      background: var(--color-accent);
+      border-color: var(--color-accent);
+    }
+
+    input:checked ~ .box:after,
+    input:checked ~ label:after {
+      color: var(--color-text-on-accent);
+    }
+
+    input:checked:focus ~ .box:before,
+    input:checked:focus ~ label:before {
+      background: var(--color-accent);
+      border-color: var(--color-border-input-focus);
+    }
+
+    input:checked:focus ~ .box:after,
+    input:checked:focus ~ label:after {
+      color: var(--color-text-on-accent);
+    }
+
+    &.radio {
+      .box:before,
+      label:before {
+        background: var(--color-bg-input);
+        border-color: var(--color-border-strong);
+      }
+
+      input:checked ~ .box:before,
+      input:checked ~ label:before {
+        background: var(--color-bg-input);
+        border-color: var(--color-accent);
+      }
+
+      input:checked ~ .box:after,
+      input:checked ~ label:after {
+        background-color: var(--color-accent);
+      }
+
+      input:focus:checked ~ .box:before,
+      input:focus:checked ~ label:before {
+        background: var(--color-bg-input);
+        border-color: var(--color-border-input-focus);
+      }
+
+      input:focus:checked ~ .box:after,
+      input:focus:checked ~ label:after {
+        background-color: var(--color-accent);
+      }
+    }
+
+    &.toggle {
+      label {
+        color: var(--color-text-primary);
+      }
+
+      .box:before,
+      label:before {
+        background: var(--color-bg-surface-active);
+      }
+
+      .box:hover::before,
+      label:hover::before {
+        background: var(--color-bg-button-hover);
+      }
+
+      input:focus ~ .box:before,
+      input:focus ~ label:before {
+        background: var(--color-bg-button-hover);
+      }
+
+      .box:after,
+      label:after {
+        background: var(--color-text-primary);
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+      }
+
+      input:checked ~ .box,
+      input:checked ~ label {
+        color: var(--color-text-heading) !important;
+      }
+
+      input:checked ~ .box:before,
+      input:checked ~ label:before {
+        background-color: var(--color-accent) !important;
+      }
+
+      input:focus:checked ~ .box,
+      input:focus:checked ~ label {
+        color: var(--color-text-heading) !important;
+      }
+
+      input:focus:checked ~ .box:before,
+      input:focus:checked ~ label:before {
+        background-color: var(--color-accent-hover) !important;
+      }
+
+      input:checked ~ .box:after,
+      input:checked ~ label:after {
+        background: var(--color-text-on-accent);
+      }
+    }
+  }
+
+  .ui.menu:not(.inverted) {
+    background: var(--color-bg-surface);
+    border-color: var(--color-border);
+    box-shadow: none;
+
+    .item {
+      color: var(--color-text-secondary);
+
+      &:before {
+        background: var(--color-divider);
+      }
+
+      &:hover {
+        background: var(--color-bg-overlay-hover);
+        color: var(--color-text-heading);
+      }
+
+      &.active {
+        background: var(--color-bg-overlay-active);
+        color: var(--color-text-heading);
+
+        &:hover {
+          background: var(--color-bg-overlay-active);
+          color: var(--color-text-heading);
+        }
+      }
+
+      &.disabled {
+        color: var(--color-text-disabled);
+      }
+    }
+
+    &.secondary {
+      background: transparent;
+      border-color: transparent;
+
+      .item {
+        color: var(--color-text-secondary);
+
+        &:hover {
+          background: var(--color-bg-overlay-hover);
+          color: var(--color-text-heading);
+        }
+
+        &.active {
+          background: var(--color-bg-overlay-active);
+          color: var(--color-text-heading);
+
+          &:hover {
+            background: var(--color-bg-overlay-active);
+            color: var(--color-text-heading);
+          }
+        }
+      }
+
+      &.pointing.menu {
+        border-bottom-color: var(--color-divider);
+
+        .item {
+          background: transparent;
+          color: var(--color-text-muted);
+
+          &:hover {
+            background: transparent;
+            color: var(--color-text-primary);
+          }
+        }
+
+        .active.item {
+          background: transparent;
+          border-color: var(--color-accent);
+          color: var(--color-text-heading);
+
+          &:hover {
+            background: transparent;
+            border-color: var(--color-accent);
+            color: var(--color-text-heading);
+          }
+        }
+      }
+    }
+
+    &.pointing:not(.secondary) {
+      .active.item:after {
+        background: var(--color-bg-surface-active);
+        border-color: var(--color-border);
+      }
+    }
+
+    &.tabular.menu {
+      background: transparent;
+      border-bottom-color: var(--color-border);
+
+      .item {
+        color: var(--color-text-muted);
+
+        &:hover {
+          color: var(--color-text-primary);
+        }
+      }
+
+      .active.item {
+        background: var(--color-bg-surface);
+        color: var(--color-text-heading);
+        border-color: var(--color-border);
+      }
+    }
+
+    &.vertical {
+      .header.item {
+        color: var(--color-text-heading);
+      }
+    }
+  }
+
+  .ui.segment:not(.inverted) {
+    background: var(--color-bg-surface);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+    box-shadow: none;
+
+    &.secondary {
+      background: var(--color-bg-surface-subtle);
+      color: var(--color-text-secondary);
+    }
+
+    &.tertiary {
+      background: var(--color-bg-app);
+      color: var(--color-text-muted);
+    }
+
+    &.basic {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+    }
+
+    &.attached {
+      border-color: var(--color-border);
+    }
+
+    &.loading:before {
+      background: rgba(34, 37, 42, 0.72);
+    }
+
+    &.loading:after {
+      border-color: var(--color-text-muted) var(--color-border) var(--color-border) var(--color-border);
+    }
+  }
+
+  .ui.tab.segment {
+    background: transparent;
+    color: var(--color-text-primary);
+  }
+
+  .ui.attached.segment.tab {
+    background: var(--color-bg-surface);
+    border-color: var(--color-border);
+  }
+
+  .ui.table:not(.inverted) {
+    background: var(--color-bg-surface);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+
+    thead th {
+      background: var(--color-bg-surface-subtle);
+      color: var(--color-text-heading);
+      border-bottom-color: var(--color-border);
+      border-left-color: var(--color-border-subtle);
+    }
+
+    tbody tr td,
+    tr td {
+      border-top-color: var(--color-border-subtle);
+      border-left-color: var(--color-border-subtle);
+      color: var(--color-text-primary);
+    }
+
+    tfoot th,
+    tfoot td {
+      background: var(--color-bg-surface-subtle);
+      color: var(--color-text-secondary);
+      border-top-color: var(--color-border);
+    }
+
+    &.basic {
+      background: transparent;
+      border-color: var(--color-border);
+
+      thead th {
+        background: transparent;
+        border-bottom-color: var(--color-border);
+      }
+
+      tbody tr {
+        border-bottom-color: var(--color-border-subtle);
+      }
+    }
+
+    &.celled {
+      tr th,
+      tr td {
+        border-left-color: var(--color-border);
+      }
+    }
+
+    &.striped {
+      tbody tr:nth-child(2n),
+      > tr:nth-child(2n) {
+        background-color: var(--color-bg-overlay-subtle);
+      }
+    }
+
+    &.selectable {
+      tbody tr:hover,
+      tbody tr td.selectable:hover {
+        background: var(--color-bg-surface-hover) !important;
+        color: var(--color-text-heading) !important;
+      }
+    }
+  }
+
+  .ui.message {
+    background: var(--color-bg-surface-elevated);
+    color: var(--color-text-primary);
+    box-shadow: 0 0 0 1px var(--color-border) inset, 0 0 0 0 transparent;
+
+    .header {
+      color: var(--color-text-heading);
+    }
+
+    > .close.icon {
+      color: var(--color-text-muted);
+
+      &:hover {
+        color: var(--color-text-primary);
+      }
+    }
+
+    &.info {
+      background-color: var(--color-info-bg);
+      color: var(--color-text-link-hover);
+      box-shadow: 0 0 0 1px rgba(56, 139, 253, 0.4) inset, 0 0 0 0 transparent;
+
+      .header {
+        color: var(--color-text-link-hover);
+      }
+    }
+
+    &.warning {
+      background-color: var(--color-warning-bg);
+      color: var(--color-warning);
+      box-shadow: 0 0 0 1px rgba(229, 184, 59, 0.4) inset, 0 0 0 0 transparent;
+
+      .header {
+        color: var(--color-warning);
+      }
+    }
+
+    &.error,
+    &.negative {
+      background-color: var(--color-danger-bg);
+      color: var(--color-danger-text);
+      box-shadow: 0 0 0 1px var(--color-danger-border) inset, 0 0 0 0 transparent;
+
+      .header {
+        color: var(--color-danger-text);
+      }
+    }
+
+    &.positive,
+    &.success {
+      background-color: var(--color-success-bg);
+      color: var(--color-success);
+      box-shadow: 0 0 0 1px rgba(63, 185, 80, 0.4) inset, 0 0 0 0 transparent;
+
+      .header {
+        color: var(--color-success);
+      }
+    }
+  }
+
+  .ui.label:not(.red):not(.orange):not(.yellow):not(.olive):not(.green):not(.teal):not(.blue):not(.violet):not(.purple):not(.pink):not(.brown):not(.black):not(.grey) {
+    background-color: var(--color-bg-surface-elevated);
+    color: var(--color-text-primary);
+    border-color: var(--color-border);
+
+    &:hover {
+      background-color: var(--color-bg-surface-hover);
+      color: var(--color-text-heading);
+    }
+
+    &.basic {
+      background: transparent;
+      border-color: var(--color-border-strong);
+      color: var(--color-text-primary);
+    }
+  }
+
+  .ui.comments {
+    .comment {
+      .author {
+        color: var(--color-text-heading);
+      }
+
+      a.author {
+        color: var(--color-text-heading);
+
+        &:hover {
+          color: var(--color-text-link);
+        }
+      }
+
+      .metadata {
+        color: var(--color-text-muted);
+
+        > a {
+          color: var(--color-text-muted);
+
+          &:hover {
+            color: var(--color-text-primary);
+          }
+        }
+      }
+
+      .text {
+        color: var(--color-text-primary);
+      }
+
+      .actions a {
+        color: var(--color-text-muted);
+
+        &:hover {
+          color: var(--color-text-primary);
+        }
+      }
+    }
+  }
+
+  .ui.accordion:not(.inverted) {
+    .title:not(.ui) {
+      color: var(--color-text-primary);
+    }
+
+    &.styled {
+      background: var(--color-bg-surface);
+      box-shadow: 0 0 0 1px var(--color-border);
+
+      .title {
+        color: var(--color-text-secondary);
+        border-top-color: var(--color-divider);
+
+        &:hover,
+        &.active {
+          color: var(--color-text-heading);
+        }
+      }
+
+      .content {
+        color: var(--color-text-primary);
+      }
+    }
+  }
+
+  .ui.progress:not(.inverted) {
+    background: var(--color-bg-surface-subtle);
+
+    .bar {
+      background: var(--color-text-muted);
+    }
+
+    &.success .bar {
+      background-color: var(--color-success);
+    }
+
+    &.warning .bar {
+      background-color: var(--color-warning);
+    }
+
+    &.error .bar {
+      background-color: var(--color-danger);
+    }
+
+    > .label {
+      color: var(--color-text-secondary);
+    }
+  }
+
+  .ui.pagination.menu:not(.inverted) {
+    background: var(--color-bg-surface);
+    border-color: var(--color-border);
+
+    .item {
+      color: var(--color-text-secondary);
+
+      &:hover {
+        background: var(--color-bg-surface-hover);
+        color: var(--color-text-heading);
+      }
+
+      &.active {
+        background: var(--color-bg-surface-active);
+        color: var(--color-text-heading);
+      }
+
+      &.disabled {
+        color: var(--color-text-disabled);
+      }
+    }
+  }
+
+  .ui.loader:not(.inverted) {
+    color: var(--color-text-primary);
+
+    &:before {
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    &:after {
+      border-color: var(--color-text-muted) transparent transparent;
+    }
+  }
+}

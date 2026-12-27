@@ -309,6 +309,8 @@ export default {
       story: 'Story',
       subscribeToCardWhenCommenting: 'Subscribe to card when commenting',
       subscribeToMyOwnCardsByDefault: 'Subscribe to my own cards by default',
+      switchToDarkMode: 'Switch to dark mode',
+      switchToLightMode: 'Switch to light mode',
       taskActions_title: 'Task Actions',
       taskAssignmentAndProjectCompletion: 'Task assignment and project completion.',
       taskListActions_title: 'Task List Actions',

@@ -5,5 +5,6 @@
 
 import ClosableContext from './ClosableContext';
 import BoardShortcutsContext from './BoardShortcutsContext';
+import ThemeContext, { AppThemeProvider } from './ThemeContext';
 
-export { ClosableContext, BoardShortcutsContext };
+export { ClosableContext, BoardShortcutsContext, ThemeContext, AppThemeProvider };

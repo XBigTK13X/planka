@@ -19,17 +19,17 @@
   }
 
   .wrapper {
-    background: #dce0e4;
+    background: var(--color-bg-surface-active);
     border-radius: 3px;
-    color: #6a808b;
+    color: var(--color-text-muted);
     display: inline-block;
     transition: background 0.3s ease;
     white-space: nowrap;
   }
 
   .wrapperHoverable:hover {
-    background: #d2d8dc;
-    color: #17394d;
+    background: var(--color-bg-button-active);
+    color: var(--color-text-primary);
   }
 
   /* Sizes */
@@ -54,17 +54,17 @@
   /* Statuses */
 
   .wrapperDueSoon {
-    background: #f2711c;
-    color: #fff;
+    background: var(--color-status-due-soon-bg);
+    color: var(--color-text-on-accent);
   }
 
   .wrapperOverdue {
-    background: #db2828;
-    color: #fff;
+    background: var(--color-status-overdue-bg);
+    color: var(--color-text-on-accent);
   }
 
   .wrapperCompleted {
-    background: #21ba45;
-    color: #fff;
+    background: var(--color-status-completed-bg);
+    color: var(--color-text-on-accent);
   }
 }

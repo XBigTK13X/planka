@@ -5,19 +5,19 @@
 
 :global(#app) {
   .content {
-    color: #fff;
+    color: var(--color-text-on-accent);
     font-size: 16px;
     line-height: 1.4;
 
     a {
-      color: #fff;
+      color: var(--color-text-on-accent);
       cursor: pointer;
       text-decoration: underline;
     }
   }
 
   .header {
-    color: #fff;
+    color: var(--color-text-on-accent);
     font-size: 24px;
     font-weight: bold;
     line-height: 1.2;
@@ -36,12 +36,12 @@
   }
 
   .wrapperError {
-    background: #cf513d;
+    background: var(--color-danger);
     box-shadow: #6e2f1a 0 1px 0;
   }
 
   .wrapperInfo {
-    background: #2185d0;
-    box-shadow: rgba(34, 36, 38, 0.15) 0 1px 0;
+    background: var(--color-accent);
+    box-shadow: var(--color-border-input) 0 1px 0;
   }
 }

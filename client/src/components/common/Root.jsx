@@ -12,6 +12,8 @@ import { ThemeProvider, ToasterProvider } from '@gravity-ui/uikit';
 import { toaster } from '@gravity-ui/uikit/toaster-singleton';
 import { ReduxRouter } from '../../lib/redux-router';
 
+import { AppThemeProvider } from '../../contexts';
+import { useTheme } from '../../hooks';
 import Paths from '../../constants/Paths';
 import Login from './Login';
 import Core from './Core';
@@ -21,26 +23,38 @@ import 'react-datepicker/dist/react-datepicker.css';
 import 'photoswipe/dist/photoswipe.css';
 import '@gravity-ui/uikit/styles/styles.css';
 import '../../lib/custom-ui/styles.css';
+import '../../semantic-dark.scss';
 
+import '../../theme.scss';
 import '../../styles.module.scss';
+
+function ThemedRoutes() {
+  const { theme } = useTheme();
+
+  return (
+    <ThemeProvider theme={theme}>
+      <ToasterProvider toaster={toaster}>
+        <Routes>
+          <Route path={Paths.LOGIN} element={<Login />} />
+          <Route path={Paths.OIDC_CALLBACK} element={<Login />} />
+          <Route path={Paths.ROOT} element={<Core />} />
+          <Route path={Paths.PROJECTS} element={<Core />} />
+          <Route path={Paths.BOARDS} element={<Core />} />
+          <Route path={Paths.CARDS} element={<Core />} />
+          <Route path="*" element={<GhostError />} />
+        </Routes>
+      </ToasterProvider>
+    </ThemeProvider>
+  );
+}
 
 function Root({ store, history }) {
   return (
     <Provider store={store}>
       <ReduxRouter history={history}>
-        <ThemeProvider theme="light">
-          <ToasterProvider toaster={toaster}>
-            <Routes>
-              <Route path={Paths.LOGIN} element={<Login />} />
-              <Route path={Paths.OIDC_CALLBACK} element={<Login />} />
-              <Route path={Paths.ROOT} element={<Core />} />
-              <Route path={Paths.PROJECTS} element={<Core />} />
-              <Route path={Paths.BOARDS} element={<Core />} />
-              <Route path={Paths.CARDS} element={<Core />} />
-              <Route path="*" element={<GhostError />} />
-            </Routes>
-          </ToasterProvider>
-        </ThemeProvider>
+        <AppThemeProvider>
+          <ThemedRoutes />
+        </AppThemeProvider>
       </ReduxRouter>
     </Provider>
   );
